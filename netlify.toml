@@ -1,0 +1,11 @@
+[build]
+  functions = "backend"
+  publish = "frontend/dist"
+
+[[redirects]]
+    from = "/api/*"
+    to = "/.netlify/functions/api/:splat"
+    status = 200
+
+[[plugins]]
+    package = "@netlify/plugin-functions-install-core"

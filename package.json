@@ -1,0 +1,22 @@
+{
+  "name": "fpademo",
+  "version": "1.0.0",
+  "description": "FPADemo",
+  "main": "index.js",
+  "scripts": {
+    "build": "cd frontend && npm install && npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jualezama/FPADemo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jualezama/FPADemo/issues"
+  },
+  "homepage": "https://github.com/jualezama/FPADemo#readme"
+}

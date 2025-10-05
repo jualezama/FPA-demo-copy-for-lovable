@@ -1,0 +1,32 @@
+exports.createWorkspacesSchema = {
+    name: {
+        isString: {
+            errorMessage: 'Name must be a String'
+        },
+        notEmpty: {
+            errorMessage: 'Name must not be empty'
+        },
+        isLength: {
+            options: {
+                min: 3,
+                max: 50
+            },
+            errorMessage: 'Name must be between 3 and 50 characters'
+        }
+    },
+    description: {
+        isString: {
+            errorMessage: 'Description must be a String'
+        },
+        notEmpty: {
+            errorMessage: 'Description must not be empty'
+        },
+        isLength: {
+            options: {
+                min: 3,
+                max: 50
+            },
+            errorMessage: 'Description must be between 3 and 50 characters'
+        }
+    }
+}
